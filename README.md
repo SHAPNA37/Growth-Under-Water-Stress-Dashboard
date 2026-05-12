@@ -47,27 +47,27 @@ The project ultimately reframed water stress as:
 ## Page 1 — Overview
 Which cities are losing groundwater and how fast?
 
-[INSERT DASHBOARD IMAGE]
+![Overview Dashboard](assets/dashboard1.png)
 
 
 
 ## Page 2 — The Investigation
 Is rainfall or heat actually causing the collapse?
 
-[INSERT DASHBOARD IMAGE]
+![Investigation Dashboard](assets/dashboard2.png)
 
 
 
 ## Page 3 — Business Risk Verdict
 Which industries face the highest exposure by city?
 
-[INSERT DASHBOARD IMAGE]
+![Business Risk Dashboard](assets/dashboard3.png)
 
 
 
 # Workflow Architecture
 
-[INSERT WORKFLOW IMAGE]
+![Workflow](assets/workflow.png)
 
 
 
@@ -186,5 +186,5 @@ liquid-assets/
 **Shapna**  
 Python · Tableau · Business Risk Intelligence
 
-- LinkedIn: [INSERT LINK]
-- Tableau Dashboard: [INSERT LINK]
+- LinkedIn: [www.linkedin.com/in/shapna-selvi-0074b6351]
+- Tableau Dashboard: [https://public.tableau.com/views/GrowthUnderWaterStressDashboard/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link]
