@@ -171,7 +171,7 @@ df[f'{sector}_exposure'] = (
 # Repository Structure
 
 ```bash
-liquid-assets/
+folder/
 │
 ├── data/
 ├── notebooks/
